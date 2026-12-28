@@ -10,7 +10,7 @@
     "versionCode": 15,
     "versionName": "1.3.10",
     "url": "https://github.com/Life7666/sonya-chat-updates/releases/download/v1.3.14/Sonya-Chat-Windows-Update-1.3.10.exe",
-    "sha256": "f47dc04fad43d451116cb5f3e708a466f07d358145410792bade6f1bb47868d2",
+    "sha256": "fd0849133431015b28f8fea7c1ec4b150dd219bc842ba8c88261b1d50b75007a",
     "notes": "Исправлен сброс скролла в начало переписки при отправке сообщения."
   }
 }
