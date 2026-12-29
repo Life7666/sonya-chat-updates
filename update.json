@@ -7,10 +7,10 @@
                     "notes":  "Исправлен сброс скролла в начало чата при отправке сообщений."
                 },
     "windows":  {
-                    "versionCode":  16,
-                    "versionName":  "1.3.11",
-                    "url":  "https://github.com/Life7666/sonya-chat-updates/releases/download/v1.3.14/Sonya-Chat-Windows-Update-1.3.11.exe",
-                    "sha256":  "95234c906a3eb4f1ae8e37a663db6e3b29e66dc3131c325c5a6e6cee7b992bfd",
-                    "notes":  "Срочный фикс: возвращено отображение чатов, соединений и QR-кода после обновления 1.3.10."
+                    "versionCode":  17,
+                    "versionName":  "1.3.12",
+                    "url":  "https://github.com/Life7666/sonya-chat-updates/releases/download/v1.3.14/Sonya-Chat-Windows-Update-1.3.12.exe",
+                    "sha256":  "83525221e0b5a7aaab4a6c5ec37f53503b9ddbb8b7191c392ebfd6e7efcf6ab0",
+                    "notes":  "Одно окно: при повторном запуске С О Н Я-Чат открывает уже запущенное окно вместо новой копии."
                 }
 }
